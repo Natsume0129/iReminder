@@ -1,0 +1,34 @@
+# Build and IDE
+**/bin/
+**/obj/
+.vs/
+.idea/
+*.user
+*.suo
+TestResults/
+artifacts/
+publish/
+# Credentials and local data
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.key
+*.pem
+**/events.json
+**/settings.json
+*.state.json
+*.state.json.*
+device.json
+delivery.json
+backups/
+logs/
+*.log
+*.tmp
+*.bak
+data/
+iReminderData/
+# OS
+Thumbs.db
+.DS_Store
