@@ -8,6 +8,7 @@ Windows 桌面 DDL 提醒工具，采用 C#、.NET 10、WPF，支持本地 JSON 
 
 - [产品需求文档](docs/PRD.md)
 - [技术设计文档](docs/TECHNICAL_DESIGN.md)
+- [开发状态](docs/developstatus.md)
 
 文档中的 Deadline 是早期产品代号；正式项目名称为 iReminder。文档内的项目结构与示例仍属于设计方案。
 
